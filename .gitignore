@@ -1,0 +1,28 @@
+# C++ build artifacts and intermediate files
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.out
+*.exe
+
+# Build directories
+build/
+CMakeFiles/
+cmake-build-*/
+bin/
+lib/
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store
+
+# ROOT data files
+*.root
+
+# CMake cache
+CMakeCache.txt
